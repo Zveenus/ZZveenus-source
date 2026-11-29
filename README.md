@@ -2,6 +2,8 @@
 
 This repo is a partial, standalone release of two modules from my Discord bot, **ZZveenus**: moderation commands and sticky roles. The rest of the bot (economy, leveling, web dashboard, appeals, subscriptions, etc.) is private and not included here — this is just the glue needed to run these two pieces on their own.
 
+in the **Releases** tab, download **Packaged.zip** it includes everything you need. All else files in the **Releases** tab is just the zip opened up and uploaded one by one.  
+
 ## What's included
 
 - **`moderation.js`** — slash commands: `/mute`, `/unmute`, `/kick`, `/ban`, `/unban`, `/purge`, `/slowmode`
