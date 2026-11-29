@@ -23,10 +23,12 @@ in the **Releases** tab, download **Packaged.zip** it includes everything you ne
    npm install
    ```
 
-2. Copy the example env file and fill in your bot's credentials:
+2. Rename the env file:
    ```
-   cp .env.example .env
+   ren .env.example .env
    ```
+   then open .env in notepad or whatever text editor.
+   
    You'll need:
    - `DISCORD_TOKEN` — your bot's token, from the Bot tab of your application
    - `DISCORD_CLIENT_ID` — your application's client ID, from the General Information tab
