@@ -46,20 +46,6 @@ in the **Releases** tab, download **Packaged.zip** it includes everything you ne
 
 Slash commands register automatically on startup.
 
-## Enabling sticky roles per server
-
-Sticky roles is **off by default**. This repo doesn't include the private bot's settings commands/dashboard, so to turn it on for a server, edit `data/config.json` after the bot has run once and created it:
-
-```json
-{
-  "YOUR_GUILD_ID": {
-    "stickyRoles": { "enabled": true }
-  }
-}
-```
-
-Restart the bot after editing.
-
 ## Notes
 
 - Data is stored locally in `data/config.json` and `data/sticky-roles.json`. Nothing is sent anywhere else.
